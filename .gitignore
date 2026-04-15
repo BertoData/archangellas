@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+*.tsbuildinfo
+vite.config.d.ts
+
+.env
+.env.*
+
+__pycache__/
+*.pyc
+
+.DS_Store
+Thumbs.db
